@@ -1,0 +1,1258 @@
+body.landing {
+  --paper: #eef5f2;
+  --accent: #006451;
+  --ink: #123837;
+  --line: #d0e1d9;
+  --soft: #d4eee2;
+  --dim: #dfeae5;
+}
+.landing #studio {
+  max-width: 1370px;
+}
+.labGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.23fr) minmax(355px, 1fr);
+  gap: clamp(14px, 2.5vw, 44px);
+  align-items: start;
+}
+.labPlot {
+  border-radius: 24px;
+  padding: 11px 12px 0;
+  background: #1c3d3f;
+  box-shadow: 0 16px 35px #0e383028;
+  overflow: hidden;
+}
+#target {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  max-height: none;
+}
+.labGrid #target {
+  cursor: crosshair;
+}
+.ruler {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  color: #fcf8e9;
+  padding: 11px 5px;
+  gap: 6px;
+  font-size: 13px;
+}
+.scoreCard {
+  display: grid;
+  gap: 10px;
+  background: #f7faf8;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  padding: 10px 15px 16px;
+}
+.flag {
+  font: bold 16px var(--mono);
+  width: 27px;
+  height: 27px;
+  border-radius: 8px;
+  display: inline-grid;
+  place-items: center;
+  color: white;
+}
+.w4 .scoreCard .square {
+  height: 34px;
+  min-height: 34px;
+  min-width: 34px;
+}
+.chooseBatch {
+  display: flex;
+  gap: 9px;
+}
+.landing .chooseBatch button {
+  padding: 7px 12px;
+  flex: 1;
+  gap: 8px;
+}
+.chooseBatch [aria-pressed='true'] {
+  border-color: var(--team);
+  box-shadow: 0 0 0 1px var(--team);
+}
+.chooseBatch [aria-pressed='false'] {
+  filter: grayscale(1);
+  opacity: 0.7;
+}
+.meter {
+  display: grid;
+  grid-template-columns: minmax(73px, auto) minmax(45px, 1fr) 53px;
+  align-items: center;
+  gap: 11px;
+  font-size: 14px;
+  font-weight: 580;
+}
+.meter > i {
+  height: 10px;
+  border-radius: 60px;
+  background: #dde7e4;
+}
+.meter i i {
+  display: block;
+  border-radius: 60px;
+  height: 100%;
+  min-width: 1px;
+}
+.meter strong {
+  font: 750 18px var(--mono);
+  text-align: right;
+}
+.w4 .reads {
+  gap: 12px;
+}
+.trials {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+.landing .trials button {
+  padding: 6px;
+}
+.trials [aria-pressed='true'] {
+  background: var(--accent);
+  color: white;
+}
+.coords {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 7px;
+  align-items: end;
+}
+#align,
+#rectified {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 50dvh;
+  justify-self: center;
+  touch-action: none;
+  border-radius: 10px;
+  cursor: crosshair;
+}
+.rawlist {
+  display: grid;
+  gap: 4px;
+  grid-template-columns: repeat(auto-fit, minmax(min(215px, 100%), 1fr));
+  margin: 10px 0 0;
+}
+.landing .rawlist button {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.rawlist .flagged {
+  background: #f1f1eb;
+  color: #545a58;
+}
+.rawlist em {
+  width: 100%;
+  text-align: left;
+}
+@media (min-width: 1070px) {
+  .labGrid {
+    grid-template-columns: minmax(0, min(74vh, 720px)) minmax(390px, 1fr);
+  }
+}
+@media (max-width: 840px) {
+  .labGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .reads {
+    grid-template-columns: repeat(auto-fit, minmax(min(235px, 100%), 1fr));
+  }
+  .labPlot {
+    width: min(100%, 590px);
+    margin: auto;
+  }
+  .labGrid > .stack {
+    gap: 12px;
+  }
+  .labGrid > .panel,
+  .labGrid > .stack > .panel {
+    padding: 14px;
+  }
+  .landing .chooseBatch button {
+    padding: 7px;
+  }
+  .ruler {
+    font-size: 12px;
+  }
+}
+@media (max-width: 540px) {
+  .labPlot {
+    padding: 7px 7px 0;
+    border-radius: 19px;
+  }
+  .ruler {
+    padding: 7px 5px;
+  }
+  .landing .chooseBatch {
+    width: 100%;
+    gap: 7px;
+  }
+  .scoreCard {
+    gap: 8px;
+    padding: 8px 11px;
+  }
+  .landing .titleRow {
+    gap: 12px;
+  }
+  .landing .titleRow .seg {
+    flex: 1;
+  }
+  .landing .titleRow .seg button {
+    flex: 1;
+  }
+  .landing .meter {
+    font-size: 13px;
+  }
+  .landing .coords button {
+    padding-inline: 9px;
+  }
+}
+
+@media (max-width: 540px) {
+  .landing .titleRow .seg {
+    flex-basis: 100%;
+  }
+  .landing .titleRow h2 {
+    font-size: 22px;
+  }
+}
+
+/* The experiment keeps a wide table and a single, legible comparison sheet. */
+body.landing {
+  --paper: #f1f4f1;
+  --accent: #086458;
+  --ink: #102d36;
+  --sub: #556969;
+  --dim: #e1e8e5;
+  --line: #d8e1df;
+  --soft: #d3eee8;
+}
+.landing #studio {
+  max-width: 1510px;
+}
+.labTitle,
+.labTitle > div:first-child,
+.measureHead,
+.labActions,
+.teamLine,
+.arenaCaption,
+.tableHeader,
+.arenaGroups,
+.challengeTop,
+.chooseGuess,
+.replayBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.labTitle {
+  margin: 2px 0 19px;
+  flex-wrap: wrap;
+}
+.labTitle > div:first-child {
+  gap: 17px;
+}
+.labTitle h2 {
+  font-size: clamp(25px, 2.3vw, 38px);
+  font-family: Georgia, 'Songti TC', 'Noto Serif CJK TC', serif;
+  font-weight: 750;
+  letter-spacing: 0.025em;
+}
+.labTitle > div:first-child > span {
+  color: var(--sub);
+  font-weight: 540;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+.arenaLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(345px, 29vw, 415px);
+  align-items: start;
+  gap: clamp(15px, 1.55vw, 26px);
+}
+.landingArena {
+  min-width: 0;
+  background: #132637;
+  color: #fff;
+  border-radius: 25px;
+  overflow: hidden;
+  border: 1px solid #0c2338;
+  box-shadow: 0 10px 26px #12344214;
+}
+.tableHeader {
+  padding: 11px 17px;
+  gap: 5px;
+  border-bottom: 1px solid #ffffff14;
+}
+.arenaGroups {
+  gap: 7px;
+}
+.keyTeam.team0,
+.team0 {
+  --strong: #b93b17;
+  --badge: #ff7443;
+  --tint: #fff0e7;
+}
+.keyTeam.team1,
+.team1 {
+  --strong: #046da2;
+  --badge: #40bcff;
+  --tint: #e6f5ff;
+}
+.keyTeam.team2,
+.team2 {
+  --strong: #05754d;
+  --badge: #58dfa4;
+  --tint: #d8fbef;
+}
+.landing .keyTeam {
+  background: #243c4f;
+  min-height: 38px;
+  gap: 8px;
+  padding: 7px 13px;
+  border-radius: 24px;
+  color: white;
+  border: 1px solid #fff1;
+  line-height: 1.1;
+  font: 700 15px var(--mono);
+}
+.landing .keyTeam i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  background: var(--badge);
+  box-shadow:
+    inset 0 2px 1px #ffffff88,
+    0 0 8px color-mix(in srgb, var(--badge) 20%, transparent);
+}
+.landing .keyTeam.team1 i {
+  border-radius: 50%;
+}
+.landing .keyTeam.team2 i {
+  transform: rotate(45deg);
+  border-radius: 2px;
+}
+.landing .keyTeam[aria-pressed='false'] {
+  color: #b2c3d1;
+  background: none;
+  text-decoration: line-through;
+}
+.landing .keyTeam[aria-pressed='false'] i {
+  background: #758b9c;
+}
+.landingArena .seg {
+  background: #071827;
+  padding: 4px;
+  border-radius: 12px;
+  gap: 0;
+}
+.landing .landingArena .seg button {
+  color: #c0d0df;
+  min-height: 34px;
+  font-weight: 620;
+  border-radius: 9px;
+  padding: 6px 12px;
+}
+.landing .landingArena .seg button[aria-pressed='true'] {
+  color: #132639;
+  background: #f0f7f6;
+}
+.landingArena #target {
+  display: block;
+  border-radius: 0;
+  cursor: grab;
+  touch-action: none;
+  aspect-ratio: 1.62;
+  width: 100%;
+  height: auto;
+  min-height: 277px;
+  max-height: min(57svh, 640px);
+}
+.landingArena #target:active {
+  cursor: grabbing;
+}
+.landingArena #target:focus-visible {
+  outline: 2px solid #8cefd8;
+  outline-offset: -3px;
+}
+.arenaCaption {
+  margin: -1px 0 0;
+  padding: 0 14px 4px 19px;
+  background: #102336;
+  color: #c3d1df;
+  font-size: 13px;
+  min-height: 42px;
+}
+.arenaCaption > span {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+}
+.landing .landingArena button.ghost {
+  color: #ccdae5;
+  min-width: 38px;
+  height: 38px;
+  min-height: 38px;
+}
+.landing .landingArena button.ghost:hover {
+  background: #37516b;
+}
+.replayBar {
+  border-top: 1px solid #ffffff17;
+  padding: 13px 17px;
+  gap: 14px;
+}
+.landing .replayBar .replay {
+  border: 0;
+  border-radius: 50%;
+  color: #0a322f;
+  background: #8ef2cf;
+}
+.replay svg {
+  fill: currentColor;
+  width: 17px;
+}
+.tenSteps {
+  display: flex;
+  flex: auto;
+  align-items: center;
+  min-width: 0;
+  justify-content: space-evenly;
+  gap: 0;
+}
+.landing .tenSteps button {
+  background: none;
+  color: #cfdeef;
+  border: 0;
+  min-width: 0;
+  padding: 0;
+  flex: auto;
+  display: grid;
+  place-items: center;
+}
+.landing .tenSteps b {
+  font: 600 15px var(--mono);
+  position: relative;
+}
+.landing .tenSteps b:after {
+  position: absolute;
+  content: '';
+  height: 3px;
+  left: 50%;
+  bottom: -9px;
+  background: #627a91;
+  width: 15px;
+  border-radius: 8px;
+  transform: translateX(-50%);
+}
+.landing .tenSteps button[aria-pressed='true'],
+.landing .tenSteps button:hover {
+  color: #83ffd6;
+  background: #294358;
+}
+.landing .tenSteps button[aria-pressed='true'] b:after {
+  background: #9affdb;
+}
+.landing .tenSteps .mutedStep {
+  opacity: 0.5;
+}
+.landing .landingArena .resetSteps[aria-pressed='true'] {
+  background: #ffffff19;
+  color: #a6ffe1;
+}
+.dataSheet {
+  display: grid;
+  align-content: start;
+  min-width: 0;
+  gap: 13px;
+}
+.experimentQuestion {
+  border-radius: 21px;
+  padding: 18px 20px 16px;
+  background: #cceee3;
+  color: #104331;
+  position: relative;
+  overflow: hidden;
+}
+.challengeTop {
+  min-height: 22px;
+  color: #205f53;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-size: 13px;
+}
+.challengeTop button.small {
+  margin: -8px -8px -6px 0;
+}
+.experimentQuestion h3 {
+  font-size: clamp(19px, 1.6vw, 24px);
+  margin: 7px 0 12px;
+  color: #0d3f35;
+}
+.experimentQuestion p {
+  color: #2d5c51;
+  font-size: 14px;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+.experimentQuestion .resultEvidence {
+  font-size: 16px;
+  min-height: 54px;
+}
+.landing .chooseGuess button {
+  flex: 1;
+  color: var(--strong);
+  background: var(--white);
+  border-color: #173c3222;
+  gap: 10px;
+  font-weight: 750;
+  font-size: 16px;
+  min-height: 45px;
+}
+.landing .chooseGuess button:before {
+  content: '';
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--badge);
+  transform: rotate(-10deg);
+}
+.landing .chooseGuess button.team1:before {
+  border-radius: 50%;
+}
+.landing .chooseGuess button:hover {
+  background: var(--tint);
+  border-color: var(--strong);
+}
+.measureHead {
+  margin: 4px 2px -4px;
+}
+.measureHead > span {
+  font-size: 13px;
+  color: var(--sub);
+}
+.reads {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+.landing .scoreCard {
+  display: grid;
+  grid-template-columns: 63px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  position: relative;
+  padding: 15px;
+  background: var(--white);
+  border-radius: 17px;
+  box-shadow: 0 1px 2px #163c3805;
+}
+.teamLine {
+  justify-content: start;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.teamLine .teamGlyph {
+  display: grid;
+  place-items: center;
+  color: var(--strong);
+  background: var(--tint);
+  font: 750 20px var(--mono);
+  width: 31px;
+  height: 31px;
+  border-radius: 10px;
+}
+.teamLine button.square {
+  position: absolute;
+  right: 10px;
+  top: 6px;
+  color: #507071;
+}
+.teamLine strong {
+  display: block;
+  font-size: 12px;
+  font-weight: 650;
+  max-width: 8em;
+}
+.teamLine small {
+  display: block;
+  line-height: 1.3;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--sub);
+  white-space: nowrap;
+}
+.landing .shiftAim {
+  align-self: end;
+  justify-self: end;
+  padding: 7px 6px;
+  font-size: 12px;
+  gap: 5px;
+  border: 0;
+  color: var(--strong);
+  background: var(--tint);
+  max-width: 90px;
+  min-height: 39px;
+}
+.landing .shiftAim[aria-pressed='true'] {
+  color: white;
+  background: var(--strong);
+}
+.landing .shiftAim svg {
+  width: 16px;
+}
+.measureValues {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+  color: var(--sub);
+}
+.measureUnit {
+  min-width: 0;
+  flex: auto;
+  flex-basis: 50px;
+}
+.measureUnit span {
+  display: block;
+  white-space: nowrap;
+}
+.measureUnit strong {
+  display: block;
+  color: var(--ink);
+  font-weight: 720;
+  line-height: 1.35;
+  font-size: clamp(20px, 1.76vw, 29px);
+  letter-spacing: -0.06em;
+}
+.measureUnit i {
+  display: block;
+  width: 100%;
+  height: 5px;
+  background: var(--dim);
+  border-radius: 8px;
+  margin-top: 6px;
+}
+.measureUnit i i {
+  background: var(--badge);
+}
+.labActions {
+  margin: -7px 0 0;
+}
+.landing .labActions button {
+  color: var(--sub);
+}
+.labNext {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+.labNext .solid {
+  flex: 1;
+}
+.landing .labNext button {
+  min-height: 49px;
+}
+.landing .chooseBatch {
+  min-width: min(330px, 100%);
+  font-variant-numeric: tabular-nums;
+}
+.landing .chooseBatch span {
+  white-space: nowrap;
+}
+.landing .labGrid #target {
+  max-height: none;
+}
+@media (min-width: 1120px) and (max-height: 814px) {
+  .landing .studioHead {
+    min-height: 75px;
+    padding-block: 11px;
+  }
+  .landingArena #target {
+    max-height: 53vh;
+  }
+  .dataSheet {
+    gap: 10px;
+  }
+  .experimentQuestion {
+    padding-block: 14px;
+  }
+  .landing .scoreCard {
+    padding: 12px 11px;
+  }
+  .replayBar {
+    padding: 9px 15px;
+  }
+}
+@media (max-width: 1080px) {
+  .arenaLayout {
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 14px;
+  }
+  .landing .scoreCard {
+    grid-template-columns: 50px minmax(0, 1fr) auto;
+    gap: 8px;
+    padding: 12px 10px;
+  }
+  .landing .shiftAim {
+    font-size: 12px;
+    padding: 7px;
+  }
+  .landing .shiftAim svg {
+    display: none;
+  }
+  .landingArena #target {
+    aspect-ratio: 1.28;
+  }
+  .landing .labNext button {
+    padding: 10px;
+    gap: 6px;
+  }
+}
+@media (max-width: 925px) {
+  .arenaLayout {
+    display: block;
+  }
+  .dataSheet {
+    margin-top: 14px;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr);
+    grid-template-rows: auto 1fr auto;
+    align-content: start;
+    gap: 8px 16px;
+  }
+  .experimentQuestion {
+    grid-area: 1/1/3/2;
+    align-self: start;
+  }
+  .measureHead {
+    grid-area: 1/2;
+    margin: 0;
+  }
+  .reads {
+    grid-area: 2/2;
+  }
+  .labActions {
+    grid-area: 3/2;
+    margin: 0;
+  }
+  .labNext {
+    grid-area: 3/1;
+  }
+  .landingArena #target {
+    aspect-ratio: 1.82;
+  }
+  .landing .labGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 720px) {
+  .dataSheet {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .dataSheet > * {
+    grid-area: auto;
+  }
+  .reads {
+    grid-template-columns: 1fr;
+  }
+  .labTitle {
+    gap: 6px;
+    margin: 0 0 12px;
+  }
+  .labTitle > div:first-child > span {
+    display: none;
+  }
+  .labTitle h2 {
+    font-size: 20px;
+  }
+  .labTitle .seg {
+    gap: 0;
+    padding: 3px;
+  }
+  .landing .labTitle .seg button {
+    font-size: 13px;
+    padding: 6px 8px;
+    min-height: 34px;
+  }
+  .tableHeader {
+    padding: 8px 10px;
+  }
+  .landingArena {
+    border-radius: 18px;
+  }
+  .landingArena #target {
+    aspect-ratio: 1.3;
+    min-height: 209px;
+    max-height: 440px;
+  }
+  .arenaGroups {
+    gap: 4px;
+  }
+  .landing .keyTeam {
+    padding: 7px 9px;
+    min-height: 35px;
+    font-size: 14px;
+    gap: 6px;
+  }
+  .landing .landingArena .seg button {
+    min-height: 30px;
+    padding: 5px 9px;
+    gap: 4px;
+    font-size: 13px;
+  }
+  .landingArena .seg svg {
+    width: 15px;
+  }
+  .arenaCaption {
+    font-size: 12px;
+    padding: 0 6px 0 12px;
+    min-height: 36px;
+  }
+  .replayBar {
+    padding: 7px 10px;
+    gap: 5px;
+  }
+  .landing .replayBar button.square {
+    width: 35px;
+    height: 35px;
+    min-height: 35px;
+    min-width: 35px;
+  }
+  .landing .replayBar .resetSteps {
+    min-width: 30px;
+  }
+  .landing .tenSteps b {
+    font-size: 13px;
+  }
+  .landing .tenSteps b:after {
+    width: 10px;
+  }
+  .experimentQuestion {
+    padding: 13px 16px;
+  }
+  .experimentQuestion h3 {
+    margin: 4px 0 11px;
+    font-size: 20px;
+  }
+  .experimentQuestion p {
+    font-size: 13px;
+  }
+  .measureHead {
+    margin: 7px 1px 0;
+  }
+  .labNext {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+  }
+  .landing .chooseBatch {
+    min-width: 0;
+  }
+}
+@media (max-width: 370px) {
+  .landingArena .seg svg {
+    display: none;
+  }
+  .landing .labTitle .seg button {
+    font-size: 12px;
+    padding: 5px 7px;
+  }
+  .labTitle h2 {
+    font-size: 18px;
+  }
+  .measureValues {
+    gap: 8px;
+  }
+  .measureUnit span {
+    font-size: 11px;
+  }
+  .measureUnit strong {
+    font-size: 18px;
+  }
+  .landing .scoreCard {
+    grid-template-columns: 46px 1fr auto;
+    padding-inline: 7px;
+  }
+  .landing .shiftAim {
+    max-width: 61px;
+  }
+  .landing .labNext button {
+    font-size: 13px;
+  }
+  .landing .keyTeam {
+    padding: 6px 8px;
+  }
+  .landing .tenSteps button {
+    padding: 0;
+    min-width: 0;
+  }
+  .landing .replayBar .resetSteps {
+    min-width: 27px;
+    width: 27px;
+  }
+}
+
+.landing .scoreCard .shiftAim {
+  font-size: 13px;
+  gap: 3px;
+  white-space: nowrap;
+  max-width: 95px;
+}
+.landing .shiftAim svg {
+  width: 15px;
+}
+.landing .shiftAim:hover {
+  color: white;
+  background: var(--strong);
+}
+.landing .teamLine .square {
+  min-height: 39px;
+  min-width: 39px;
+}
+@media (max-width: 425px) {
+  .landing .scoreCard .shiftAim {
+    font-size: 12px;
+    gap: 2px;
+    padding-inline: 5px;
+  }
+}
+@media (min-width: 841px) and (max-width: 925px) {
+  .landing .labGrid {
+    grid-template-columns: 1.1fr 1fr;
+  }
+}
+@media (max-width: 830px) {
+  .landing .chooseBatch span {
+    font-size: 13px;
+  }
+}
+
+.landing .measureHead h3 small {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--sub);
+  margin-left: 5px;
+}
+.landing .measureHead button {
+  padding: 4px 6px;
+  min-height: 32px;
+  color: var(--sub);
+}
+.landing .measureHead button[aria-pressed='true'] {
+  color: #00574c;
+  background: var(--soft);
+}
+.concealed .measureUnit strong,
+.concealed .measureUnit > i {
+  visibility: hidden;
+}
+.concealed .measureUnit {
+  position: relative;
+}
+.concealed .measureUnit:after {
+  content: '?';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  background: #eaf0ed;
+  color: #2b5451;
+  border-radius: 7px;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 690;
+}
+
+/* The recording board keeps a measured square, even in a very short window. */
+.landing .paperGrid {
+  position: relative;
+}
+.landing .paperGrid #target {
+  display: block;
+  width: 100%;
+  touch-action: pinch-zoom;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.landing .changeTrial #target {
+  touch-action: auto;
+  cursor: auto;
+}
+.instrument {
+  min-width: 0;
+  align-self: start;
+  background: linear-gradient(130deg, #1a3c47, #112637);
+  border-radius: 22px;
+  box-shadow: 0 16px 48px -12px #11324455;
+}
+.instrument .labPlot {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+.landing .boardHint {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 48px;
+  color: #ddedf2;
+  padding: 12px 18px;
+  font-size: 14px;
+}
+.boardHint svg {
+  color: #9ff3d4;
+  flex: none;
+}
+#loupe {
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+  pointer-events: none;
+  position: absolute;
+  top: 11px;
+  left: 11px;
+  width: clamp(104px, 32%, 184px);
+  border-radius: 16px;
+  padding: 4px 4px 6px;
+  color: #e9fffa;
+  background: #0f2e3f;
+  box-shadow:
+    0 10px 26px #041b3363,
+    0 0 0 2px #bcf4e1;
+  font: 600 clamp(11px, 2.7cqw, 15px)/1.4 var(--mono);
+}
+#loupe.atRight {
+  right: 11px;
+  left: auto;
+}
+#loupe canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+#loupe b {
+  white-space: nowrap;
+}
+.landing .recordTitle h2,
+.landing .changeTrial h3,
+.landing .titleRow:has(+ .changeTrial) h2 {
+  font-family: Georgia, 'Songti TC', 'PingFang HK', serif;
+  font-size: clamp(22px, 2.2vw, 33px);
+}
+.landing .instrument .ruler {
+  color: #d7e7eb;
+  line-height: 1.4;
+  gap: 4px 9px;
+  padding-inline: 3px;
+}
+.landing .recordSheet,
+.landing .trialCard {
+  border-color: #d9dfda;
+  background: #fffef9;
+  box-shadow: 0 5px 16px #28454108;
+}
+.landing .recordSheet h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+.recordSheet .trialSummary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  line-height: 1.4;
+  margin-top: 3px;
+  padding-top: 15px;
+  border-top: 1px dashed #c0ccc1;
+}
+.landing .recordSheet .trials button {
+  font-family: var(--mono);
+  font-weight: 650;
+  border-color: #c9dbd3;
+  background: #eef4ed;
+  color: #0d4a45;
+}
+.landing .recordSheet .trials button[aria-pressed='true'] {
+  background: #075f56;
+  color: #fff;
+  box-shadow: inset 0 -3px #0a4438;
+}
+.landing .recordSheet .trials button:disabled {
+  border-style: dashed;
+  color: #465257;
+  background: none;
+  opacity: 0.65;
+}
+.landing .recordSheet .trials button:not([aria-pressed='true']):enabled:hover {
+  border-color: #09725f;
+  background: #d9f8ed;
+}
+.recordSheet .coords {
+  background: #edf1ec;
+  padding: 12px 14px 14px;
+  border-radius: 13px;
+}
+.recordSheet .coords input {
+  font-weight: 620;
+  color: #143632;
+  font-size: 17px;
+  font-variant-numeric: tabular-nums;
+}
+.recordSheet .coords button {
+  min-height: 48px;
+}
+.landing .evidenceStrip {
+  background: radial-gradient(ellipse at 10% 100%, #21465b, transparent 60%), #11283b;
+  color: #eafbff;
+  border-radius: 18px;
+  display: grid;
+  gap: 13px;
+  padding: clamp(16px, 1.8vw, 25px);
+  box-shadow: 0 13px 36px -15px #19385444;
+}
+.evidenceTitle,
+.evidenceNumbers {
+  display: grid;
+  align-items: center;
+  gap: 16px;
+  grid-template-columns: minmax(89px, 1.12fr) repeat(2, minmax(0, 1fr));
+}
+.evidenceStrip .evidenceTitle {
+  font-size: 13px;
+  font-weight: 620;
+  color: #cfdfe6;
+}
+.evidenceStrip .evidenceNumbers {
+  font: 600 14px var(--mono);
+  white-space: nowrap;
+}
+.evidenceNumbers > div {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.evidenceNumbers .flag {
+  font-size: 13px;
+  width: 25px;
+  height: 25px;
+}
+.evidenceNumbers .part {
+  display: grid;
+  font-size: 17px;
+  gap: 6px;
+}
+.evidenceNumbers .part i {
+  height: 5px;
+  background: #d2f6ff26;
+  border-radius: 8px;
+}
+.evidenceNumbers .part i::before {
+  content: '';
+  display: block;
+  height: 100%;
+  width: var(--level);
+  border-radius: inherit;
+  background: #8fecd3;
+}
+.evidenceNumbers .bias i::before {
+  background: #ffb977;
+}
+.evidenceStrip p {
+  font-size: 13px;
+  color: #bfd2df;
+}
+@media (max-width: 840px) {
+  .landing .instrument {
+    width: min(100%, 590px);
+    margin-inline: auto;
+  }
+  .boardHint {
+    font-size: 13px;
+  }
+  .landing .recordSheet .actions button {
+    flex: 1 1 auto;
+  }
+  .landing .recordSheet .actions.between button {
+    flex: 0 0 auto;
+  }
+}
+@media (max-width: 470px) {
+  .landing .recordSheet .coords {
+    padding: 10px 9px 12px;
+  }
+  .recordSheet .coords input {
+    padding-inline: 7px;
+  }
+  .landing .instrument .ruler {
+    font-size: 11px;
+  }
+  .instrument {
+    border-radius: 19px;
+  }
+  .landing .recordSheet .coords button {
+    padding-inline: 10px;
+  }
+  .instrument .labPlot {
+    padding-top: 1px;
+  }
+  .landing .boardHint {
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 11px 12px;
+  }
+  .landing .evidenceStrip {
+    gap: 10px;
+  }
+  .evidenceStrip .evidenceTitle {
+    font-size: 12px;
+  }
+  .evidenceTitle,
+  .evidenceNumbers {
+    gap: 10px;
+    grid-template-columns: 94px repeat(2, minmax(0, 1fr));
+  }
+  .evidenceNumbers > div {
+    gap: 7px;
+  }
+  .evidenceStrip .evidenceNumbers {
+    font-size: 12px;
+  }
+  .evidenceNumbers .part {
+    font-size: 15px;
+  }
+  .instrument .labPlot {
+    border-radius: 0;
+  }
+}
+@media (max-width: 369px) {
+  .landing .recordSheet .coords svg {
+    display: none;
+  }
+  .landing .recordSheet .coords input {
+    font-size: 16px;
+    padding-inline: 5px;
+  }
+  .landing .recordSheet .trials button {
+    font-size: 13px;
+  }
+}
