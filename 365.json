@@ -31,5 +31,43 @@
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-023-target-lab/main/catalogue/preview.webp"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-023-target-lab/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-023-target-lab/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "準確度",
+        "精密度",
+        "平均位置",
+        "偏差",
+        "離散程度",
+        "重複試驗",
+        "數據分析"
+      ],
+      "en": [
+        "accuracy",
+        "precision",
+        "mean position",
+        "bias",
+        "scatter",
+        "repeated trials",
+        "data analysis"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "先只看最接近靶心的一次，請各組預測哪一批最穩定。顯示全部落點後，圈出各批的平均位置，分別比較它與靶心的距離及落點圍繞平均位置的分散程度。\n\n第三批只改一個條件。若有同學想排除某次試驗，先記下原因，再比較保留及排除該點時的結果。",
+      "en": "Show only the closest hit and predict the most consistent batch. Reveal all trials and mark each mean position. Compare its distance from the target separately from the spread around that mean.\n\nChange one condition for the third batch. If a pupil wants to exclude a trial, record the reason first and compare results with and without it."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "落點很集中，為甚麼仍然偏離靶心？",
+          "en": "How can a tight cluster still miss the target?"
+        },
+        "answer": {
+          "zh-HK": "集中表示各次結果相近。再看平均位置和靶心的距離，若一直向同一方向偏移，可以先檢查校正方法或瞄準位置。",
+          "en": "A tight cluster means the results are close to one another. Check the distance and direction from the target to the mean. A consistent offset gives a reason to review calibration or aim."
+        }
+      }
+    ]
+  }
 }
